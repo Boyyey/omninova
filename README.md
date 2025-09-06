@@ -175,11 +175,7 @@ OMNINOVA_TELEMETRY=false
 - **Scalability**: Horizontal scaling with Redis
 - **Memory**: Optimized for 4GB+ RAM systems
 - **Storage**: Intelligent caching reduces I/O
-
-## 🤝 Contributing
-
-We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details.
-
+- 
 ### Development Setup
 ```bash
 # Fork and clone the repository
@@ -211,13 +207,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Streamlit for the amazing UI framework
 - The open-source AI community for inspiration
 - All contributors who make this project possible
-
-## 📞 Support
-
-- **Documentation**: [docs.omninova.ai](https://docs.omninova.ai)
-- **Issues**: [GitHub Issues](https://github.com/yourusername/omninova/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/omninova/discussions)
-- **Email**: support@omninova.ai
 
 ---
 
